@@ -1,0 +1,8 @@
+{
+  "width": 64,
+  "height": 32,
+  "sprites": [
+    {"name": "icon-a", "x": 0, "y": 0, "width": 16, "height": 16},
+    {"name": "icon-b", "x": 16, "y": 0, "width": 16, "height": 16}
+  ]
+}
